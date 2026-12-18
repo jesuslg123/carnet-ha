@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carnet",
+        "description": "Crea un token en la web de Carnet: menú de la cuenta, Home Assistant. Lee todos los coches que ves allí, o los que elegiste.",
+        "data": {
+          "token": "Token"
+        },
+        "sections": {
+          "advanced": {
+            "name": "Avanzado",
+            "description": "Solo para usar otro backend de Carnet, como uno local.",
+            "data": {
+              "url": "Dirección del backend",
+              "key": "Clave pública"
+            }
+          }
+        }
+      },
+      "reauth_confirm": {
+        "title": "Nuevo token de Carnet",
+        "description": "El token se revocó. Crea otro en la web de Carnet con la misma cuenta.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Carnet no conoce este token. ¿Se revocó?",
+      "cannot_connect": "No se pudo conectar con Carnet."
+    },
+    "abort": {
+      "already_configured": "Esta cuenta ya está añadida.",
+      "wrong_account": "Ese token es de otra cuenta.",
+      "reauth_successful": "Token sustituido."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "driving": {
+        "name": "En marcha"
+      }
+    },
+    "sensor": {
+      "fuel": {
+        "name": "Combustible"
+      },
+      "fuel_percent": {
+        "name": "Nivel de combustible"
+      },
+      "fuel_read_at": {
+        "name": "Lectura de combustible"
+      },
+      "battery": {
+        "name": "Batería"
+      },
+      "last_trip_distance": {
+        "name": "Distancia del último viaje"
+      },
+      "last_trip_fuel": {
+        "name": "Combustible del último viaje"
+      },
+      "last_trip_consumption": {
+        "name": "Consumo del último viaje"
+      },
+      "last_trip_duration": {
+        "name": "Duración del último viaje"
+      },
+      "last_trip_end": {
+        "name": "Fin del último viaje"
+      },
+      "last_refuel": {
+        "name": "Último repostaje"
+      },
+      "last_refuel_added": {
+        "name": "Repostado la última vez"
+      },
+      "distance_since_refuel": {
+        "name": "Distancia desde el repostaje"
+      },
+      "total_distance": {
+        "name": "Distancia total"
+      },
+      "total_fuel": {
+        "name": "Combustible total"
+      }
+    }
+  }
+}

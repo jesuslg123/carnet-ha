@@ -1,0 +1,13 @@
+{
+  "domain": "carnet",
+  "name": "Carnet",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/jesuslg123/carnet-ha",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/jesuslg123/carnet-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

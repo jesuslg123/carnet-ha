@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carnet",
+        "description": "Make a token in Carnet's web app: account menu, Home Assistant. It reads every car you can see there, or the ones you picked.",
+        "data": {
+          "token": "Token"
+        },
+        "sections": {
+          "advanced": {
+            "name": "Advanced",
+            "description": "Only to use another Carnet backend, such as a local one.",
+            "data": {
+              "url": "Backend address",
+              "key": "Public key"
+            }
+          }
+        }
+      },
+      "reauth_confirm": {
+        "title": "New Carnet token",
+        "description": "The token was revoked. Make a new one in Carnet's web app with the same account.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Carnet does not know this token. Was it revoked?",
+      "cannot_connect": "Could not reach Carnet."
+    },
+    "abort": {
+      "already_configured": "This account is already added.",
+      "wrong_account": "That token belongs to another account.",
+      "reauth_successful": "The token was replaced."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "driving": {
+        "name": "Driving"
+      }
+    },
+    "sensor": {
+      "fuel": {
+        "name": "Fuel"
+      },
+      "fuel_percent": {
+        "name": "Fuel level"
+      },
+      "fuel_read_at": {
+        "name": "Fuel read"
+      },
+      "battery": {
+        "name": "Battery"
+      },
+      "last_trip_distance": {
+        "name": "Last trip distance"
+      },
+      "last_trip_fuel": {
+        "name": "Last trip fuel"
+      },
+      "last_trip_consumption": {
+        "name": "Last trip consumption"
+      },
+      "last_trip_duration": {
+        "name": "Last trip duration"
+      },
+      "last_trip_end": {
+        "name": "Last trip end"
+      },
+      "last_refuel": {
+        "name": "Last refuel"
+      },
+      "last_refuel_added": {
+        "name": "Last refuel added"
+      },
+      "distance_since_refuel": {
+        "name": "Distance since refuel"
+      },
+      "total_distance": {
+        "name": "Total distance"
+      },
+      "total_fuel": {
+        "name": "Total fuel"
+      }
+    }
+  }
+}
