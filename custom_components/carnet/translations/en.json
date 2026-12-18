@@ -44,16 +44,16 @@
     },
     "sensor": {
       "fuel": {
-        "name": "Fuel"
+        "name": "Fuel in tank"
       },
       "fuel_percent": {
-        "name": "Fuel level"
+        "name": "Tank level"
       },
       "fuel_read_at": {
-        "name": "Fuel read"
+        "name": "Fuel last read"
       },
       "battery": {
-        "name": "Battery"
+        "name": "Hybrid battery"
       },
       "last_trip_distance": {
         "name": "Last trip distance"
@@ -80,10 +80,10 @@
         "name": "Distance since refuel"
       },
       "total_distance": {
-        "name": "Total distance"
+        "name": "Recorded distance"
       },
       "total_fuel": {
-        "name": "Total fuel"
+        "name": "Recorded fuel used"
       }
     }
   }

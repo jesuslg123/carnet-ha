@@ -44,16 +44,16 @@
     },
     "sensor": {
       "fuel": {
-        "name": "Combustible"
+        "name": "Combustible en el depósito"
       },
       "fuel_percent": {
-        "name": "Nivel de combustible"
+        "name": "Nivel del depósito"
       },
       "fuel_read_at": {
-        "name": "Lectura de combustible"
+        "name": "Última lectura del combustible"
       },
       "battery": {
-        "name": "Batería"
+        "name": "Batería híbrida"
       },
       "last_trip_distance": {
         "name": "Distancia del último viaje"
@@ -80,10 +80,10 @@
         "name": "Distancia desde el repostaje"
       },
       "total_distance": {
-        "name": "Distancia total"
+        "name": "Distancia registrada"
       },
       "total_fuel": {
-        "name": "Combustible total"
+        "name": "Combustible gastado registrado"
       }
     }
   }

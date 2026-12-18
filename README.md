@@ -24,11 +24,11 @@ One device per car, named as in the web app. A car shared with you later, or a n
 | Entity | Meaning |
 |---|---|
 | Driving | On while a Trip is under way. The car uploads every 5 minutes, so it shows up within minutes. |
-| Fuel, Fuel level | Litres left, and the share of the tank when its size is known. |
-| Battery | The hybrid battery at the end of the latest Trip, as the car reports it. |
+| Fuel in tank, Tank level | Litres left, and the share of the tank when its size is known. Whole litres: the car reports no decimals. |
+| Hybrid battery | The hybrid battery at the end of the latest Trip, in Wh as the car reports it. |
 | Last trip distance, fuel, consumption, duration, end | The latest finished Trip, merged as in the web app. Consumption is only given over enough distance to mean something. |
-| Last refuel, Last refuel added, Distance since refuel | |
-| Total distance, Total fuel | Everything recorded; they only grow. |
+| Last refuel, Last refuel added, Distance since refuel | When it was, the litres added, and the kilometres since: a Trip that spans the refuel counts only from there on. |
+| Recorded distance, Recorded fuel used | What the car itself has recorded since it started uploading, with the whole litres of its gauge. Trips imported from elsewhere are left out. They only grow, so Home Assistant's statistics give each day's and month's totals. |
 
 ### Event
 
