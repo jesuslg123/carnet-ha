@@ -6,10 +6,14 @@ Home Assistant reads from Carnet's backend every 5 minutes. The car never talks 
 
 ## Install
 
-1. In HACS, open the menu, choose **Custom repositories** and add this repository as an **Integration**.
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jesuslg123&repository=carnet-ha&category=integration)
+
+1. Press the button above, or in HACS open the menu, choose **Custom repositories** and add this repository as an **Integration**.
 2. Install **Carnet** and restart Home Assistant.
 3. In Carnet's web app, open the account menu, choose **Home Assistant** and make a token. It reads every car you can see there, owned or shared with you, unless you pick some.
-4. In Home Assistant, go to **Settings → Devices & services → Add integration → Carnet** and paste the token.
+4. Press the button below, or go to **Settings → Devices & services → Add integration → Carnet**, and paste the token.
+
+   [![Open your Home Assistant instance and start setting up Carnet.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=carnet)
 
 A token can only read. Revoke it in the web app whenever you like; Home Assistant then asks for a new one of the same account.
 
